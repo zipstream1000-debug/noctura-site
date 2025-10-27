@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noctura – Gothic Apparel & Jewelry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container header‐inner">
+      <h1 class="logo">Noctura</h1>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section with smoke canvas behind text -->
+  <section class="hero" id="home">
+    <canvas id="smokeCanvas"></canvas>
+    <div class="hero-content container">
+      <h2>Embrace the Shadows</h2>
+      <p>Gothic apparel, jewelry, accessories & more. Explore the darkness with style.</p>
+      <a href="#shop" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Product Grid -->
+  <section class="shop" id="shop">
+    <div class="container">
+      <h2>Best‑Selling Items</h2>
+      <div class="product-grid">
+        <div class="product">
+          <img src="images/product1.jpg" alt="Product 1">
+          <h3>“Raven’s Embrace” Black Lace Dress</h3>
+          <p class="price">$149.00</p>
+          <button class="btn buy-btn">Buy Now</button>
+        </div>
+        <div class="product">
+          <img src="images/product2.jpg" alt="Product 2">
+          <h3>Crimson Heart Pendant</h3>
+          <p class="price">$89.00</p>
+          <button class="btn buy-btn">Buy Now</button>
+        </div>
+        <div class="product">
+          <img src="images/product3.jpg" alt="Product 3">
+          <h3>Midnight Velvet Cloak</h3>
+          <p class="price">$199.00</p>
+          <button class="btn buy-btn">Buy Now</button>
+        </div>
+        <!-- add more products as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section with Lightbox -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <h2>Visual Catalog</h2>
+      <div class="gallery-grid">
+        <img src="images/product1.jpg" alt="Gallery 1" class="lightbox-trigger">
+        <img src="images/product2.jpg" alt="Gallery 2" class="lightbox-trigger">
+        <img src="images/product3.jpg" alt="Gallery 3" class="lightbox-trigger">
+        <!-- more gallery images -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-image" src="" alt="Expanded Image">
+  </div>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" name="name" required>
+        <input type="email" placeholder="Your Email" name="email" required>
+        <textarea placeholder="Your Message" name="message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2025 Noctura. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="smokeCanvas.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
